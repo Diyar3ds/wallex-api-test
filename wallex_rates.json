@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source": "Wallex API",
+  "generated_utc": "2026-12-12T14:55:39Z",
+  "timestamp_utc": "2026-12-12T14:55:39Z",
+  "price_usd": 0.776,
+  "gram": {
+    "symbol": "GRAMUSDT",
+    "price_usd": 0.776,
+    "price_usdt": 0.776,
+    "last": 0.776,
+    "bid": 0.78,
+    "ask": 0.787
+  },
+  "prices": {
+    "gram_usdt_last": 0.776,
+    "usdt_tmn_last": 291629,
+    "gram_tmn_direct_last": 229998,
+    "gram_tmn_estimate": 226304.104,
+    "ton_usdt_last": null,
+    "ton_tmn_direct_last": null,
+    "ton_tmn_estimate": null
+  },
+  "markets": {
+    "GRAMUSDT": {
+      "symbol": "GRAMUSDT",
+      "name_fa": "گرام - تتر",
+      "name_en": "Gram - Tether",
+      "last": 0.776,
+      "bid": 0.78,
+      "ask": 0.787,
+      "buy_status": "ENABLE",
+      "sell_status": "ENABLE"
+    },
+    "USDTTMN": {
+      "symbol": "USDTTMN",
+      "name_fa": "تتر - تومان",
+      "name_en": "Tether - Toman",
+      "last": 291629,
+      "bid": 291630,
+      "ask": 291631,
+      "buy_status": "ENABLE",
+      "sell_status": "ENABLE"
+    },
+    "GRAMTMN": {
+      "symbol": "GRAMTMN",
+      "name_fa": "گرام - تومان",
+      "name_en": "Gram - TOMAN",
+      "last": 229998,
+      "bid": 225984,
+      "ask": 229995,
+      "buy_status": "ENABLE",
+      "sell_status": "ENABLE"
+    },
+    "TONUSDT": {
+      "symbol": "TONUSDT",
+      "name_fa": "تون کوین - تتر",
+      "name_en": "Ton - Tether",
+      "last": null,
+      "bid": null,
+      "ask": null,
+      "buy_status": null,
+      "sell_status": null
+    },
+    "TONTMN": {
+      "symbol": "TONTMN",
+      "name_fa": "تون کوین - تومان",
+      "name_en": "Ton - Toman",
+      "last": null,
+      "bid": null,
+      "ask": null,
+      "buy_status": null,
+      "sell_status": null
+    }
+  },
+  "checks": {
+    "public_endpoint_success": true,
+    "authenticated_endpoint_success": true
+  }
+}
